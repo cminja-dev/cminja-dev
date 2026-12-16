@@ -1,12 +1,12 @@
 # Minja Čitaković
 
-Applied AI engineer and senior QA automation engineer from Belgrade, Serbia.
+Senior QA automation engineer (SDET) from Belgrade, Serbia.
 
-- **Applied AI:** LLM fine-tuning for Serbian and function calling, Whisper speech recognition for Serbian (9.0% WER), RAG assistants and real-time voice agents. Models and datasets: [huggingface.co/cminja](https://huggingface.co/cminja)
-- **QA automation:** led end-to-end test automation with Cypress and Playwright (TypeScript), API testing, visual regression, Jenkins
-- **Front-end:** React, Angular, React Native (Expo)
+- **Test automation:** built an end-to-end test framework from scratch in Cypress and led its move to Playwright with TypeScript; API testing and monitoring (Postman, Newman), visual regression, Jenkins and GitLab CI
+- **Software:** React, Next.js, Node.js, React Native (Expo), Angular
+- **LLM applications:** a RAG assistant (Next.js, Pinecone, OpenAI API, Cloudflare) and a real-time voice-agent platform
 - **Company:** owner of XGaming Consulting, an IT consulting and software development company
 
 Most of my work lives in private client and company repositories. Selected projects will be published here soon.
 
-[LinkedIn](https://www.linkedin.com/in/cminja/) · [Hugging Face](https://huggingface.co/cminja)
+[LinkedIn](https://www.linkedin.com/in/cminja/)
